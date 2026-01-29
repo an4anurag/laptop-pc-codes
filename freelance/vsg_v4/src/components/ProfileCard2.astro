@@ -1,0 +1,38 @@
+---
+// src/components/ProfileCard.astro
+import constant from "../constant/constant.json"
+import { reverseFormatString, starRating } from '../utils/utils.ts';
+
+interface Props {
+    profilename: string;
+    profiletype: string;
+    ratings: string;
+}
+
+const { profilename, profiletype, ratings } = Astro.props;
+const slug = reverseFormatString(profilename)
+const profileUrl = `${constant.profile_location}${profilename}`;
+---
+
+<div class="related-profile bg-[#1a0b4b] rounded-lg shadow-lg overflow-hidden">
+    <a href={profileUrl}>
+        <div class="w-full h-64 bg-cover bg-center category-link"
+            style={`background-image: url('${constant.website_url}${constant.image_location}${profilename}.jpg');`}
+            >
+            <span></span><span></span><span></span><span></span>
+        </div>
+    </a>
+    <div class="p-4 text-center">
+        <h4 class="font-semibold text-white animate-[slideInRight_1.2s_ease-out]">{slug}</h4>
+        <p class="text-[#ffd700] animate-[fadeIn_1.5s_ease-out]">25 <span>|</span> {profiletype}</p>
+        <div class="flex justify-center items-center gap-1 mt-1 animate-[fadeIn_1.5s_ease-out]">
+            <span class="text-lg text-[#ffd700]">{starRating(ratings)}</span>
+            <span class="text-xs text-gray-300"> {profiletype}/5</span>
+        </div>
+        <a href={profileUrl}>
+            <h4 class="font-semibold bg-pink-800 text-white animate-[slideInRight_1.2s_ease-out] mt-2 py-2 rounded">
+                View Profile
+            </h4>
+        </a>
+    </div>
+</div>

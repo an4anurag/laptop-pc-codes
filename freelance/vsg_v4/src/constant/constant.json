@@ -1,0 +1,131 @@
+{
+    "website_temp_url":"https://www.vipstreetgirl.com/",
+    "website_url":"http://localhost:4321/",
+    "website_url1":"",
+    "service_url":"/services",
+    "model_url":"/models",
+    "location_url":"/locations",
+    "rate_url":"/rates",
+    "contact_url":"/contacts",
+    "image_location":"escort/resource/images/",
+    "location_location":"/escort/location/",
+    "profile_location":"/profiles/",
+    "logo_name":"streetescortgirl",
+    "mobile_number":"8294049060",
+    "whatsapp_number":"8294049060",
+    "whatsapp_chat_api":"https://wa.link/ivgiz4", 
+    "service_message":"Hi, this is vipstreetgirl, available for service",
+    "random_words": ["LUXURY", "ELITE", "VIP", "PREMIUM"],
+    "escort_category": ["Housewife Escorts", "College Girls Escorts", "Airhostess Escorts", "Independent Escorts", "VIP Escorts", "Business", "Local Escorts Girls", "IT Escorts", "Celebrity", "Busty", "Cheap Escorts Girls"],
+    "escort_locations" :["BTM Layout", "Marathahalli", "Banaswadi", "Koramangala", "Whitefield", "Bellandur", "Indiranagar", "Yeshwanthpur", "Bommanahalli", "Jigani", "Madiwala", "Hebbal", "Ramamurthy Nagar", "Doddaballapur", "Domlur"],
+    "escortsHighProfiles" : [
+        { "name": "Sonal",  "age": "26", "category": "Celebrity" },
+        { "name": "Anchal", "age": "22", "category": "Celebrity" },
+        { "name": "Anjali", "age": "26", "category": "Celebrity" },
+        { "name": "Anu",    "age": "25", "category": "Celebrity" },
+        { "name": "Divya",  "age": "24", "category": "Celebrity" },
+        { "name": "Joya",   "age": "26", "category": "Celebrity" },
+        { "name": "Kavya",  "age": "26", "category": "Celebrity" },
+        { "name": "Latika", "age": "29", "category": "Celebrity" },
+        { "name": "Lucky",  "age": "26", "category": "Celebrity" },
+        { "name": "Nidhi",  "age": "23", "category": "Celebrity" }
+    ],
+    "escortsNewProfiles" : [
+        { "name": "Payal",   "age": "26", "category": "Celebrity" },
+        { "name": "Priya",   "age": "26", "category": "Celebrity" },
+        { "name": "Riya",    "age": "26", "category": "Celebrity" },
+        { "name": "Sonam",   "age": "26", "category": "Celebrity" },
+        { "name": "Srishti", "age": "26", "category": "Celebrity" }
+    ],
+    "pricingPlans": [
+        {
+            "duration": "2 HOURS",
+            "price": "₹ 15,000 / 2 HR",
+            "popular": true,
+            "features": [
+                { "name": "Massage", "included": true },
+                { "name": "2 Hours Time", "included": true },
+                { "name": "Deep Massage", "included": true },
+                { "name": "Talk", "included": false },
+                { "name": "Long Drive", "included": false },
+                { "name": "Go to PUB & BAR", "included": false }
+            ]
+        },
+        {
+            "duration": "3 HOURS",
+            "price": "₹ 20,000 / 3 HR",
+            "popular": true,
+            "features": [
+                { "name": "Massage", "included": true },
+                { "name": "2 Hours Time", "included": true },
+                { "name": "Talk", "included": true },
+                { "name": "Deep Massage", "included": true },
+                { "name": "Long Drive", "included": false },
+                { "name": "Go to PUB & BAR", "included": false }
+            ]
+        },
+        {
+            "duration": "FULL NIGHT",
+            "price": "₹ 40,000 / NIGHT",
+            "popular": true,
+            "highlight": true,
+            "features": [
+                { "name": "Massage", "included": true },
+                { "name": "2 Hours Time", "included": true },
+                { "name": "Talk", "included": true },
+                { "name": "Deep Massage", "included": true },
+                { "name": "Long Drive", "included": true },
+                { "name": "Go to PUB & BAR", "included": true }
+            ]
+        }
+    ],
+
+    "combined_services_by_locations": [
+        [
+            [
+                { "label": "Escort Services in BTM Layout", "href": "locations/btm-layout.html" },
+                { "label": "Escort Agency in Jigani", "href": "locations/best-agency-in-jigani.html" },
+                { "label": "Service in Basavanagudi", "href": "locations/contact-in-basavanagudi.html" },
+                { "label": "Service in Koramangala", "href": "locations/in-koramangala.html" },
+                { "label": "Service in Madiwala", "href": "locations/in-madiwala.html" },
+                { "label": "Agencies in Madiwala", "href": "locations/agencies-in-madiwala.html" },
+                { "label": "Services in Byatarayanapura", "href": "locations/services-byatarayanapura.html" }
+            ],
+            [
+                { "label": "Escort in Bommanahalli", "href": "locations/-in-bommanahalli.html" },
+                { "label": "Escort in Byatarayanapura", "href": "locations/-in-byatarayanapura.html" },
+                { "label": "Escort in Dasharali", "href": "locations/-in-dasharali.html" },
+                { "label": "Escort in Doddaballapur", "href": "locations/-in-doddaballapur.html" },
+                { "label": "Escort in Kamamhalli", "href": "locations/-in-kamamhalli.html" },
+                { "label": "Escort in Kormanagala", "href": "locations/-in-kormanagala.html" },
+                { "label": "Escort in Domlur", "href": "locations/-in-domlur.html" }
+            ],
+            [
+                { "label": "Independent in Jigani", "href": "locations/independent--in-jigani.html" },
+                { "label": "Independent in Bommanahalli", "href": "locations/independent--in-bommanahalli.html" },
+                { "label": "VIP Service in Mahadevpura", "href": "locations/vip-in-mahadevpura.html" },
+                { "label": "Escort in Whitefield", "href": "locations/whitefield-in-.html" },
+                { "label": "Escort in Madiwala", "href": "locations/madiwala-.html" },
+                { "label": "Madiwala", "href": "locations/madiwala.html" }
+            ]
+        ],
+        [
+            [
+                { "label": "Escort in Bannerghatta Road", "href": "locations/bannerghatta-road-.html" },
+                { "label": "College in Bannerghatta Road", "href": "locations/college-bannerghatta-road.html" },
+                { "label": "Hotel Service in Basavanagudi", "href": "locations/basavanagudi-hotel-service.html" }
+            ],
+            [
+                { "label": "Near Forum Mall", "href": "locations/-near-forum-mall.html" },
+                { "label": "Personal Dating Services in Whitefield", "href": "locations/personal-dating-services-in-whitefield.html" },
+                { "label": "VIP Service in Whitefield", "href": "locations/vip-service-whitefield.html" }
+            ],
+            [
+                { "label": "Trusted in Kengeri", "href": "locations/trusted--in-kengeri.html" },
+                { "label": "Independent Kengeri", "href": "locations/independent-kengeri.html" },
+                { "label": "Escort in Bangalore Kengeri", "href": "locations/-in-bangalore-kengeri.html" }
+            ]
+        ]
+    ],
+    "background_image":"https://www.inbangaloreescorts.com/escort-bangalore/ashita-escort-bangalore.jpg"
+}

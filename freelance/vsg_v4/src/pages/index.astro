@@ -1,0 +1,215 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Banner from "../components/BannerComponent.astro"
+import AboutUs from "../components/AboutUsComponent.astro"
+import TextAreaComponent from "../components/TextAreaComponent.astro"
+import FAQComponent from "../components/FAQComponent.astro"
+import constant from "../constant/constant.json"
+
+import ProfileCard from '../components/ProfileCard.astro';
+import EscortCatogoryCard from '../components/EscortCatogoryCard.astro';
+import EscortLocationsCard from '../components/EscortLocationsCard.astro';
+import PricingCard from '../components/PricingCard.astro'
+import WhatsappTop from "../components/WhatsappTop.astro";
+
+---
+
+<BaseLayout >
+    <!-- Banner -->
+    <section
+        id="home"
+        class="banner-bg min-h-screen flex flex-col justify-center items-center text-center relative"
+        style={`--banner-bg-image: url(${constant.background_image});`}
+    >
+        <h2 class="text-5xl md:text-7xl font-bold mb-6 animate-h2">
+            BANGALORE <span class="bg-gradient-to-r from-[#ff1a8c] to-[#ffd700] text-transparent bg-clip-text"><span class="random-word">PREMIUM</span></span> ESCORTS
+        </h2>
+        <p class="mb-8 animate-p max-w-5xl font-sans"><b>Bangalore Escorts</b> - Offer your desires with Bangalore's major escort agency, which offers a hand -selected selection of stunning models, College Girls, Independent Escorts and VIP Peers.</p>
+        <WhatsappTop/>
+        <div class="absolute bottom-0 left-0 w-full h-24 bg-gradient-to-t from-[#0a0a23] to-transparent"></div>
+    </section>
+
+    <!-- Banner Bottom -->
+    <Banner/>
+	
+    <!-- About Us -->
+    <AboutUs/>
+
+    <!-- Escort Profiles -->
+    <section id="gallery" class="py-16 bg-gradient-to-b from-[#2e1a47] to-[#0f0f2e]">
+        <div class="max-w-screen-xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 animate-h2">
+                <span class="text-[#ffd700]">High Class</span> Profile Girls List
+            </h2>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+            {constant.escortsHighProfiles.map(profile => (
+                <ProfileCard
+                name={profile.name}
+                age={profile.age}
+                category={profile.category}
+                />
+            ))}
+            </div>
+        </div>
+    </section>
+    
+    <!-- Poster -->
+    <section class="poster py-8 bg-gradient-to-b from-[#0a0a23] to-[#2a2a72]">
+        <img alt="Rentagirls Number" class="lazyload w-full" data-src="https://www.inbangaloreescorts.com/escort-bangalore/rupul-escort-girl.jpg" src="https://www.inbangaloreescorts.com/escort-bangalore/loading.gif">
+    </section>
+
+    <!-- New Arrival -->
+    <section class="new-arrival-cont py-16 bg-gradient-to-b from-[#2a2a72] to-[#0a0a23]">
+        <div class="container">
+            <div class="new-arrival grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="new-arrival-text">
+                    <h2 class="text-2xl font-semibold mb-4 animate-h2"> <span class="text-[#ffd700]">College Escort
+                            Bangalore</span> - Youth, Attractive and Considering Partner</h2>
+                    <p class="text-gray-300 mb-4 animate-p font-sans">College escorts bring young energy combined with
+                        Bangalore sophistication, making them a favorite option among customers that want an experience
+                        that is both refreshed and pranlar. These escorts are often university students or recent
+                        graduates, who bring the correct mixture of natural beauty, lively interaction and innocence and
+                        attraction.
+
+                        Our <a href="https://inbangaloreescorts.com/" class="text-[#ffd700] hover:underline">college
+                            escorts</a> are carefully chosen for their professionalism, respect and ability to maintain
+                        complete privacy. Whether you are looking for a partner for a casual meat-up or an exciting
+                        night in the city, these girls offer a fresh perspective and an unforgettable experience.
+                        Book a <a href="https://inbangaloreescorts.com/" class="text-[#ffd700] hover:underline">college
+                            escort in Bangalore</a> through our agency guarantee:
+
+                        Profiles verified with authentic photos
+
+                        Sociable, intelligent and attractive personality
+
+                        Complete discretion and privacy together during your time
+
+                        Experience the attraction and vibrancy of college Escort Bangalore, and enjoy moments filled
+                        with laughter, real relations and endless enthusiasm.
+                    </p>
+                    <br>
+                    <!-- <script src="/whatsapp.js"></script> -->
+                    <div id="wa-btn3"></div>
+                    <!-- <script is:inline>
+                        insertButton("wa-btn3", whatsappDesigns[3]);
+                    </script> -->
+
+                </div>
+                <div class="new-arrive-img">
+                    <img alt="Bangalore Escort Models" class="w-full rounded-lg shadow-lg object-cover"
+                        src="https://www.inbangaloreescorts.com/escort-bangalore/nandani-bangalore-escort.jpg"
+                        loading="lazy" />
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrival Escorts -->
+    <section class="escorts-list-cont py-16 bg-gradient-to-b from-[#0a0a23] to-[#2a2a72]">
+        <div class="container">
+            <h2 class="text-3xl font-bold text-center mb-12 animate-h2">
+                <span class="text-[#ffd700]"> InBangaloreEscort Have New Arrival Escorts </span>
+                List
+            </h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+            {constant.escortsNewProfiles.map(profile => (
+                <ProfileCard
+                name={profile.name}
+                age={profile.age}
+                category={profile.category}
+                />
+            ))}
+            </div>
+        </div>
+    </section>
+    
+    <!-- Escort Category -->
+    <section class="escort-category py-16 bg-gradient-to-b from-[#2a2a72] to-[#0a0a23]">
+        <div class="container">
+            <h2 class="text-3xl font-bold text-center mb-12 animate-h2"><span class="text-[#ffd700]">Bangalore Escorts</span> Category</h2>
+            <div class="category-lists">
+            {constant.escort_category.map(name=>(
+                <EscortCatogoryCard
+                        category_name={name}
+                    />
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- Escort Areas -->
+    <section class="escort-category py-16 bg-gradient-to-b from-[#2a2a72] to-[#0a0a23]">
+        <div class="large-box">
+            <h2 class="text-2xl font-bold mb-6 animate-h2 text-center">All Bangalore Locations</h2>
+            <div class="category-lists">
+                {constant.escort_locations.map(name=>(
+                    <EscortLocationsCard
+                        category_name={name}
+                    />
+                ))}
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Text Area -->
+    <TextAreaComponent/>
+
+    <!-- Rates Configuarations -->
+    <section class="bg-[#000240] text-white py-16 px-4">
+        <div class="text-center mb-10">
+            <h2 class="text-2xl font-bold text-yellow-300 uppercase">
+                price list in Bangalore – Affordable rates for premium services
+            </h2>
+            <p class="mt-2 font-medium">
+                The prices for our services are negotiable and depend on the type of service you choose.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+            {constant.pricingPlans.map((plan, index) => (
+                <PricingCard
+                highlight={plan.highlight}
+                popular={plan.popular}
+                duration={plan.duration}
+                price={plan.price}
+                features={plan.features}
+                />
+            ))}
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <FAQComponent/>
+
+    <!-- Service By location -->
+    <!-- <div style="font-family: 'Arial', sans-serif; background: linear-gradient(to bottom, #0a0a23, #2a2a72); color: #ffffff; padding: 40px; border-radius: 15px; box-shadow: 0 8px 16px rgba(0,0,0,0.3);">
+        <h2 style="text-align: center; font-size: 28px; margin-bottom: 30px; text-transform: uppercase; letter-spacing: 2px; color: #00C4FF; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
+            Escort Services by Location
+        </h2>
+
+        {constant.combined_services_by_locations.map(item =>(
+            <div style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+                {item.map((column: LocationItem[], colIndex) => (
+                <div style="width: 33%; min-width: 300px; margin-bottom: 20px;">
+                    <ul style="list-style-type: none; padding: 0;">
+                        {column.map((item, index) => (
+                        <li style="margin-bottom: 12px;">
+                            <a
+                            href={item.href}
+                            style="color: #00C4FF; text-decoration: none; transition: all 0.3s ease; font-weight: 600; display: inline-block; transform-origin: center;"
+                            >
+                            ✔ {item.label}
+                            </a>
+                        </li>
+                        ))}
+                    </ul>
+                </div>
+                ))}
+            </div>
+        ))}
+    </div> -->
+
+</BaseLayout>

@@ -1,0 +1,52 @@
+---
+interface Feature {
+  name: string;
+  included: boolean;
+}
+
+interface Props {
+  highlight?: boolean;
+  popular: boolean;
+  duration: string;
+  price: string;
+  features: Feature[];
+}
+const { highlight, popular, duration, price, features} = Astro.props;
+---
+
+
+
+<div class={`relative rounded-xl p-6 text-center bg-yellow-100 text-[#4b0202] shadow-lg border ${highlight ? "border-red-500 scale-105" : ""}`} >
+    <div class={`relative rounded-xl p-6 text-center bg-yellow-100 text-[#4b0202] shadow-lg border}`} >
+        {popular && (
+        <div class="absolute top-0 left-0 bg-red-700 text-white text-xs px-2 py-1 rounded-br-lg font-semibold">
+            Most Popular
+        </div>
+        )}
+
+        <div class="bg-red-800 text-yellow-200 font-bold py-1 px-4 inline-block rounded-t-md mb-4">
+        {duration}
+        </div>
+
+        <h3 class="text-3xl font-bold mb-2">{price}</h3>
+
+        <ul class="space-y-2 text-left mt-4 mb-6">
+        {features.map((feature) => (
+            <li class="flex items-center gap-2">
+            {feature.included ? (
+                <svg class="text-green-600 w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                </svg>
+            ) : (
+                <svg class="text-red-500 w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            )}
+            <span>{feature.name}</span>
+            </li>
+        ))}
+        </ul>
+
+        <div class="book-now-btn"></div>
+    </div>
+</div>

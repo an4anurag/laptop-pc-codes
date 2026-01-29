@@ -1,0 +1,28 @@
+<div class="fixed bottom-4 right-4 z-50 flex flex-col items-end gap-3">
+  <div id="floating-btn"></div>
+  <div id="custom-btn"></div>
+</div>
+
+<script type="module" is:inline>
+  import { insertButton, floatingBtn, customDesign } from "../scripts/buttons";
+
+  insertButton("floating-btn", floatingBtn);
+  insertButton("custom-btn", customDesign);
+</script>
+
+
+<!-- <FloatingContact /> -->
+
+    <!-- Floating Contact -->
+<!-- <div class="fixed bottom-4 right-4 z-50 flex flex-col items-end gap-3">
+        <div id="floating-btn"></div>
+        <script>
+            insertButton("floating-btn", floatingBtn);
+        </script>
+<br>
+<div id="custom-btn"></div>
+    <script> 
+        insertButton("custom-btn", customDesign);
+    </script>
+    
+</div> -->

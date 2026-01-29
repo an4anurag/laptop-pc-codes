@@ -1,0 +1,15 @@
+---
+import constant from '../constant/constant.json'
+
+interface Props {
+    category_name: string;
+}
+
+const { category_name} = Astro.props;
+---
+
+
+<a href=`${constant.whatsapp_chat_api}`
+    class="category-link animate-p"><span></span><span></span><span></span><span></span>
+    {category_name}
+</a>

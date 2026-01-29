@@ -1,0 +1,17 @@
+---
+import constant from '../constant/constant.json'
+import { formatString } from '../utils/utils.ts';
+
+interface Props {
+    category_name: string;
+}
+
+const { category_name} = Astro.props;
+const locationUrl = `${constant.website_url}${constant.location_location}${formatString(category_name)}.html`
+---
+
+
+<a href=`${locationUrl}`
+    class="category-link animate-p"><span></span><span></span><span></span><span></span>
+    {category_name}
+</a>

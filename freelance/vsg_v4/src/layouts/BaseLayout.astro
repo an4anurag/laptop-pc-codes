@@ -1,0 +1,65 @@
+---
+import '../styles/global.css';
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro"
+import WhatsappBottom from '../components/WhatsappBottom.astro';
+import constant from "../constant/constant.json"
+
+const { title = "💋 Bangalore Escorts | Premium Bangalore Escort & Call Girls Services" , description = "Bangalore Escorts offers top-tier escorts services in Bangalore. Browse verified profiles of elite Bangalore call girls, professional available 24/7 ." } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="google-site-verification" content="sQTie3drkLdaInOEiyoYf1KypRp0HId9zGqfgGON8Gc" />
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content="💋 Bangalore Escorts | Premium Bangalore Escorts & Call Girls Services">
+    <meta name="keywords" content="InBangaloreEscorts, Bangalore escorts, escort service Bangalore, Bangalore call girls, VIP escorts Bangalore, independent escorts, Bangalore escort agency,Bangalore escorts, escort service Bangalore, call girls in Bangalore, Bangalore escort agency, independent escorts Bangalore, VIP escort Bangalore, Bangalore female escorts">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content={constant.website_url}>
+    <meta property="og:description" content="InBangaloreEscorts offers top-tier escorts services in Bangalore. Browse verified profiles of elite Bangalore call girls, professional available 24/7 .">
+    <meta content="yes" name="ALLOW-SEARCH" />
+    <meta content="all" name="AUDIENCE" />
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta content="index, follow" name="YahooSeeker" />
+    <meta content="index, follow" name="msnbot" />
+    <meta content="index, follow" name="googlebot" />
+    <meta name="author" content="InBangalaoreEscorts">
+    <meta name="language" content="English">
+    <meta property="og:image" content="/escort-bangalore/zoya-bangalore-escort.jpg">
+    <link href="/escort-bangalore/favi.jpg" rel="shortcut icon" type="image/x-icon">
+    <link href="/escort-bangalore/favi.jpg" rel="icon" type="image/svg+xml">
+    <link href="/escort-bangalore/favi.jpg" rel="apple-touch-icon">
+    <link href={constant.website_url} rel="canonical">
+    <slot name="head" />
+    <link rel="stylesheet" href="/styles/global.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4" is:inline></script>
+
+
+    <script is:inline type='application/ld+json'>{
+	"@context": "http://schema.org",
+	"@type": "Product",
+	"name": "streetescortgirl",
+	"aggregateRating": {
+		"@type": "AggregateRating",
+		"ratingValue": "5",
+		"ratingCount": "5",
+		"reviewCount": "8343"
+	} 
+    } 
+    </script>
+</head>
+<body>
+    <Header />
+    <slot />
+    <WhatsappBottom/>
+    <Footer />
+</body>
+</html>
+

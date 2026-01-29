@@ -1,0 +1,46 @@
+---
+import { promise } from "astro:schema";
+import profilesdetails from "../../constant/profiledetails.json";
+import ProfileLayout from "../../layouts/ProfileLayout.astro";
+
+const { locationname } = Astro.params;
+
+export async function getStaticPaths() {
+    return profilesdetails.map(profile => ({
+        params: { locationname: profile.profilename }
+    }));
+}
+
+const profile = profilesdetails.find(p => p.profilename === locationname);
+
+if (!profile) {
+    throw new Error("Profile not found");
+}
+
+// get 5 recommendations (exclude current user)
+const recommendations = profilesdetails.filter(p => p.profilename !== locationname).slice(0, 5);
+---
+
+<ProfileLayout 
+    profilename = { profile?.profilename??""}
+    profiletype = { profile?.profiletype??""}
+    aboutprofile = { profile?.aboutprofile??""}
+    highlight = { profile?.highlight??""}
+    ratings = { profile?.ratings??""}
+    age = { profile?.age??""}
+    height = { profile?.height??""}
+    bodytype = { profile?.bodytype??""}
+    breast = { profile?.breast??""}
+    hair = { profile?.hair??""}
+    eyes = { profile?.eyes??""}
+    nationality = { profile?.nationality??""}
+    language = { profile?.language??""}
+    location = { profile?.location??""}
+    one_hour = { profile?.one_hour??""}
+    three_hours = { profile?.three_hours??""}
+    full_night = { profile?.full_night??""}
+    over_night = { profile?.over_night??""}
+    about_paragraph={ profile?.about_paragraph ??""}
+    recommendations={ recommendations }
+/>
+

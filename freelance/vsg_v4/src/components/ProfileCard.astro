@@ -1,0 +1,37 @@
+---
+// src/components/ProfileCard.astro
+import constant from "../constant/constant.json"
+import { formatString } from '../utils/utils.ts';
+
+interface Props {
+    name: string;
+    age: string;
+    category: string;
+}
+
+const { name, age, category } = Astro.props;
+const slug = formatString(name)
+const profileUrl = `${constant.profile_location}${slug}`;
+---
+
+<div class="profile bg-[#1a0b4b] rounded-lg shadow-lg overflow-hidden">
+    <a href={profileUrl}>
+        <div
+        class="w-full h-96 bg-cover bg-center category-link"
+        style={`background-image: url('${constant.website_url}${constant.image_location}${slug}.jpg');`}
+        >
+        <span></span><span></span><span></span><span></span>
+        </div>
+    </a>
+    <div class="profile-name p-4 text-center">
+        <h4 class="font-semibold text-white animate-h2">{name}</h4>
+        <p class="text-[#ffd700] animate-p">
+            {age} <span>|</span> {category}
+        </p>
+        <a href={profileUrl}>
+            <h4 class="font-semibold bg-pink-800 text-white animate-h2">
+                View Profile
+            </h4>
+        </a>
+    </div>
+</div>

@@ -1,0 +1,30 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ProfileCard from '../components/ProfileCard.astro';
+import constant from "../constant/constant.json"
+import ModelPageDescription from "../components/modelComponent/ModelPageDescription.astro"
+import WhatsappTop from "../components/WhatsappTop.astro";
+
+const escortsProfiles = [...constant.escortsHighProfiles, ...constant.escortsNewProfiles];
+---
+
+
+<BaseLayout class="text-white">
+    <section class="escorts-list-cont py-16 bg-gradient-to-b from-[#0a0a23] to-[#2a2a72]">
+        <div class="container">
+            <h2 class="text-3xl font-bold text-center mb-4 animate-h2"><span class="text-[#ffd700]">Bangalore Escorts Have New Arrival Escorts</span> List</h2>
+            <WhatsappTop/>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+                {escortsProfiles.map(profile => (
+                <ProfileCard
+                name={profile.name}
+                age={profile.age}
+                category={profile.category}
+                />
+                ))}
+            </div>
+        </div>
+        <ModelPageDescription/>
+    </section>
+</BaseLayout>

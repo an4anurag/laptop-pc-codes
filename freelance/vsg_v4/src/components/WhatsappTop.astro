@@ -1,0 +1,29 @@
+---
+import constant from '../constant/constant.json'
+const formattedPhone = constant.mobile_number.replace(/\D/g, '');
+---
+<div class="flex justify-center">
+    <div class="flex flex-col md:flex-row gap-4 mb-8 animate-[fadeIn_1.5s_ease-out]">
+        
+        <!-- Call Button -->
+        <a 
+        href={`tel:+${formattedPhone}`} 
+        class="bg-gradient-to-r from-[#ff1a8c] to-[#ffd700] px-8 py-3 rounded-full text-lg font-semibold flex items-center hover:from-[#e6007a] hover:to-[#e6b800]"
+        >
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/phone.png" alt="Call" class="w-5 mr-2" />
+        Call: {constant.mobile_number}
+        </a>
+
+        <!-- WhatsApp Button -->
+        <a 
+        href={constant.whatsapp_chat_api} 
+        class="bg-green-600 px-8 py-3 rounded-full text-lg font-semibold flex items-center hover:bg-green-700"
+        target="_blank"
+        rel="noopener noreferrer"
+        >
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/whatsapp.png" alt="WhatsApp" class="w-5 mr-2" />
+        WhatsApp
+        </a>
+        
+    </div>
+</div>

@@ -1,0 +1,39 @@
+---
+import constant from '../constant/constant.json'
+
+---
+
+
+<header class="bg-gradient-to-r from-[#0a0a23] to-[#2a2a72] py-4 sticky top-0 z-50">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center">
+            <a href={constant.website_url} class="hover:text-yellow-400 transition-colors">
+                <h1 class="text-2xl sm:text-3xl font-bold animate-h1">
+                    <span class="text-rose-600">Street</span><span class="text-emerald-600">Escort</span>
+                </h1>
+            </a>
+
+            <nav class="hidden md:flex space-x-6 text-white">
+                <a href="/" class="hover:text-yellow-400 transition-colors">Home</a>
+                <a href={constant.service_url} class="hover:text-yellow-400 transition-colors">Services</a>
+                <a href={constant.model_url} class="hover:text-yellow-400 transition-colors">Models</a>
+                <a href={constant.location_url} class="hover:text-yellow-400 transition-colors">Location</a>
+                <a href={constant.rate_url} class="hover:text-yellow-400 transition-colors">Rate</a>
+                <a href={constant.contact_url} class="hover:text-yellow-400 transition-colors">Contact</a>
+            </nav>
+            <div class="md:hidden cursor-pointer menu-icon" onclick="toggleMenu()">
+                <span class="block w-7 h-0.5 bg-white mb-1.5"></span>
+                <span class="block w-7 h-0.5 bg-white mb-1.5"></span>
+                <span class="block w-7 h-0.5 bg-white"></span>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-gradient-to-r from-[#0a0a23] to-[#2a2a72] mt-4 p-4 rounded-lg">
+            <a href="/"="block py-2 hover:text-yellow-400 transition-colors">Home</a>
+            <a href={constant.service_url} class="block py-2 hover:text-yellow-400 transition-colors">Services</a>
+            <a href={constant.model_url} class="block py-2 hover:text-yellow-400 transition-colors">Model</a>
+            <a href={constant.location_url} class="block py-2 hover:text-yellow-400 transition-colors">Location</a>
+            <a href={constant.rate_url} class="block py-2 hover:text-yellow-400 transition-colors">Rate</a>
+            <a href={constant.contact_url} class="block py-2 hover:text-yellow-400 transition-colors">Contact</a>
+        </div>
+    </div>
+</header>
